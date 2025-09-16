@@ -1,0 +1,23 @@
+1. Multidimensional array
+	Multidimensional array adalah array yang memiliki lebih dari satu dimensi, 	artinya elemen-elemennya juga berupa array. Bentuk yang paling umum adalah 	array 2 dimensi, yang bisa dibayangkan seperti tabel dengan baris dan 	kolom.
+	
+	Contoh penggunaan : kita ingin menyimpan nilai mahasiswa dalam sebuah 	tabel, 	di mana baris mewakili mahasiswa dan kolom mewakili mata kuliah.
+
+2. 13 method string java
+	-length() → menghitung panjang string.
+	-charAt(int index) → mengambil karakter pada posisi tertentu.
+	-substring(int begin, int end) → mengambil bagian dari string.
+	-contains(CharSequence s) → mengecek apakah substring ada dalam string.
+	-equals(Object another) → membandingkan isi string dengan string lain.
+	-equalsIgnoreCase(String another) → membandingkan string tanpa 		memperhatikan huruf besar/kecil.
+	-compareTo(String another) → membandingkan dua string secara leksikografis.
+	-toUpperCase() → mengubah semua huruf menjadi kapital.
+	-toLowerCase() → mengubah semua huruf menjadi kecil.
+	-trim() → menghapus spasi di awal dan akhir string.
+	-replace(CharSequence old, CharSequence new) → mengganti substring dengan 	substring lain.
+	-split(String regex) → memecah string berdasarkan pola tertentu.
+	-indexOf(String str) → mengembalikan indeks pertama suatu substring.
+
+3. Keuntungan Immutability dalam Java
+	-Keamanan (Security): Objek String tidak bisa diubah setelah dibuat, 	sehingga aman digunakan di lingkungan seperti database URL, username, 	password, dan thread.
+	-Thread-safety dan Caching: Karena immutable, objek String bisa dibagikan 	antar-thread tanpa khawatir terjadi perubahan nilai. Ini juga memungkinkan 	penyimpanan string di String Pool untuk efisiensi memori.
